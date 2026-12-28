@@ -12,7 +12,7 @@
 
 ### 🚀 About Me
 
-Full-Stack Engineer with 2+ years at **eGain**, where my code ran in front of **125K+ daily users** across Fortune 500 clients. Since then, I've built a production AI SaaS from scratch using **RAG and LLMs**, and I've been taking on full-stack and React Native projects for Singapore-based clients.
+Full-Stack Engineer with 3+ years at **eGain**, where my code ran in front of **125K+ daily users** across Fortune 500 clients. Since then, I've built a production AI SaaS from scratch using **RAG and LLMs**, and I've been taking on full-stack and React Native projects for Singapore-based clients.
 
 - 💼 Building AI-powered products with RAG pipelines, vector search, and LLM integration
 - 🛠️ Freelancing on full-stack SaaS platforms — from auth and permissions to payments
