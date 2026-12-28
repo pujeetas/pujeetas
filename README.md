@@ -17,7 +17,7 @@ Full-Stack Engineer with 3+ years at **eGain**, where my code ran in front of **
 - 💼 Building AI-powered products with RAG pipelines, vector search, and LLM integration
 - 🛠️ Freelancing on full-stack SaaS platforms — from auth and permissions to payments
 - 🌱 Currently exploring deeper AI/LLM architecture patterns and React Native
-- 📫 Reach me at **pujeeta@gmail.com**
+- 📫 Reach me at **pujeeta98@gmail.com**
 
 ---
 
