@@ -3,7 +3,7 @@
 
 <p align="center">
   📍 Singapore &nbsp;|&nbsp;
-  📧 <a href="mailto:pujeeta@gmail.com">pujeeta@gmail.com</a> &nbsp;|&nbsp;
+  📧 <a href="mailto:pujeeta@gmail.com">pujeeta98@gmail.com</a> &nbsp;|&nbsp;
   🔗 <a href="https://linkedin.com/in/pujeetasingh">LinkedIn</a> &nbsp;|&nbsp;
   🌐 <a href="https://pujeeta-portfolio.vercel.app">Portfolio</a>
 </p>
